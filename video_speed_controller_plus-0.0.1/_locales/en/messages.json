@@ -44,6 +44,9 @@
   "shortcuts_heading": {
     "message": "Shortcuts"
   },
+  "shortcuts_shift_hint": {
+    "message": "<em>To use Shift and other modifiers: click the key field for a shortcut row and press e.g. Shift+Z.</em>"
+  },
   "preferences_heading": {
     "message": "Preferences"
   },
@@ -280,6 +283,12 @@
   },
   "shortcut_jump": {
     "message": "Jump to marker"
+  },
+  "shortcut_frame_rewind": {
+    "message": "Step one frame back"
+  },
+  "shortcut_frame_advance": {
+    "message": "Step one frame forward"
   },
   "shortcut_display": {
     "message": "Show/hide controller"

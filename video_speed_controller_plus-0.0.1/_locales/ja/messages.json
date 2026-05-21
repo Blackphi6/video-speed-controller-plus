@@ -44,6 +44,9 @@
   "shortcuts_heading": {
     "message": "ショートカット"
   },
+  "shortcuts_shift_hint": {
+    "message": "<em>Shift などの修飾キーは、各行のキー欄をクリックして Shift+Z のように入力すると割り当てられます。</em>"
+  },
   "preferences_heading": {
     "message": "環境設定"
   },
@@ -280,6 +283,12 @@
   },
   "shortcut_jump": {
     "message": "マーカーへジャンプ"
+  },
+  "shortcut_frame_rewind": {
+    "message": "1コマ戻る"
+  },
+  "shortcut_frame_advance": {
+    "message": "1コマ進む"
   },
   "shortcut_display": {
     "message": "コントローラー表示の切替"

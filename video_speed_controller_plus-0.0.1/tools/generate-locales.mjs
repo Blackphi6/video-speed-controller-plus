@@ -40,6 +40,9 @@ const en = {
   btn_reset: msg('Reset'),
   aria_more_actions: msg('More actions'),
   shortcuts_heading: msg('Shortcuts'),
+  shortcuts_shift_hint: msg(
+    '<em>To use Shift and other modifiers: click the key field for a shortcut row and press e.g. Shift+Z.</em>',
+  ),
   preferences_heading: msg('Preferences'),
   add_new: msg('Add New'),
   prefs_audio_label: msg(
@@ -161,6 +164,8 @@ vsc-controller { top: 50px !important; }
   shortcut_pause: msg('Pause'),
   shortcut_mark: msg('Set marker'),
   shortcut_jump: msg('Jump to marker'),
+  shortcut_frame_rewind: msg('Step one frame back'),
+  shortcut_frame_advance: msg('Step one frame forward'),
   shortcut_display: msg('Show/hide controller'),
   ph_press_key: msg('press a key'),
   ph_value_numeric: msg('value (0.10)'),
@@ -244,6 +249,9 @@ const ja = {
   btn_reset: msg('リセット'),
   aria_more_actions: msg('その他の操作'),
   shortcuts_heading: msg('ショートカット'),
+  shortcuts_shift_hint: msg(
+    '<em>Shift などの修飾キーは、各行のキー欄をクリックして Shift+Z のように入力すると割り当てられます。</em>',
+  ),
   preferences_heading: msg('環境設定'),
   add_new: msg('追加'),
   prefs_audio_label: msg(
@@ -359,6 +367,8 @@ const ja = {
   shortcut_pause: msg('一時停止'),
   shortcut_mark: msg('マーカー設定'),
   shortcut_jump: msg('マーカーへジャンプ'),
+  shortcut_frame_rewind: msg('1コマ戻る'),
+  shortcut_frame_advance: msg('1コマ進む'),
   shortcut_display: msg('コントローラー表示の切替'),
   ph_press_key: msg('キーを押す'),
   ph_value_numeric: msg('値（0.10）'),
@@ -456,6 +466,9 @@ const zhCN = {
   btn_default: msg('默认'),
   aria_more_actions: msg('更多操作'),
   shortcuts_heading: msg('快捷键'),
+  shortcuts_shift_hint: msg(
+    '<em>修饰组合键：点击某一行的按键框后按下例如 Shift+Z 即可绑定。</em>',
+  ),
   preferences_heading: msg('偏好设置'),
   add_new: msg('新增'),
   prefs_audio_label: msg(
@@ -569,6 +582,8 @@ const zhCN = {
   shortcut_pause: msg('暂停'),
   shortcut_mark: msg('设置标记'),
   shortcut_jump: msg('跳到标记'),
+  shortcut_frame_rewind: msg('后退一帧'),
+  shortcut_frame_advance: msg('前进一帧'),
   shortcut_display: msg('显示/隐藏控制器'),
   ph_press_key: msg('按下按键'),
   ph_value_numeric: msg('数值（0.10）'),

@@ -44,6 +44,9 @@
   "shortcuts_heading": {
     "message": "快捷键"
   },
+  "shortcuts_shift_hint": {
+    "message": "<em>修饰组合键：点击某一行的按键框后按下例如 Shift+Z 即可绑定。</em>"
+  },
   "preferences_heading": {
     "message": "偏好设置"
   },
@@ -280,6 +283,12 @@
   },
   "shortcut_jump": {
     "message": "跳到标记"
+  },
+  "shortcut_frame_rewind": {
+    "message": "后退一帧"
+  },
+  "shortcut_frame_advance": {
+    "message": "前进一帧"
   },
   "shortcut_display": {
     "message": "显示/隐藏控制器"

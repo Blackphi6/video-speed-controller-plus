@@ -258,6 +258,13 @@ h3 {
   color: var(--md-on-surface);
 }
 
+.shortcuts-hint {
+  margin: -8px 0 16px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--md-on-surface-variant);
+}
+
 section {
   margin: 0 0 32px;
 }
